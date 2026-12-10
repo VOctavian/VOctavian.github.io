@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "title": "Design System: Octavian Vacarciuc, CV",
+  "extensions": {
+    "colorMeta": {
+      "signal-amber": { "role": "primary", "displayName": "Signal Amber", "canonical": "#f2c230", "theme": "dark", "cssVar": "--amber", "tonalRamp": ["#3a2c04", "#5c4507", "#82620b", "#a9800f", "#d1a114", "#f2c230", "#f7d672", "#fcefc4"] },
+      "board-black": { "role": "neutral", "displayName": "Board Black", "canonical": "#0b0b0b", "theme": "dark", "cssVar": "--page", "tonalRamp": ["#0b0b0b", "#121212", "#1c1c1c", "#262626", "#3a3a3a", "#5e5e5e", "#9a9a9a", "#e6e6e6"] },
+      "housing-black": { "role": "neutral", "displayName": "Housing Black", "canonical": "#121212", "theme": "dark", "cssVar": "--housing", "tonalRamp": ["#0b0b0b", "#121212", "#1c1c1c", "#262626", "#3a3a3a", "#5e5e5e", "#9a9a9a", "#e6e6e6"] },
+      "flap-module": { "role": "neutral", "displayName": "Flap Module", "canonical": "#262626", "theme": "dark", "cssVar": "--module", "tonalRamp": ["#0b0b0b", "#121212", "#1c1c1c", "#262626", "#3a3a3a", "#5e5e5e", "#9a9a9a", "#e6e6e6"] },
+      "flap-module-top": { "role": "neutral", "displayName": "Flap Module Top", "canonical": "#2e2e2e", "theme": "dark", "cssVar": "--module-top", "tonalRamp": ["#0b0b0b", "#151515", "#212121", "#2e2e2e", "#424242", "#666666", "#a0a0a0", "#e8e8e8"] },
+      "flap-seam": { "role": "neutral", "displayName": "Flap Seam", "canonical": "#000000", "theme": "dark", "cssVar": "--seam", "tonalRamp": ["#000000", "#0b0b0b", "#1c1c1c", "#2e2e2e", "#4a4a4a", "#707070", "#a8a8a8", "#e6e6e6"] },
+      "board-white": { "role": "neutral", "displayName": "Board White", "canonical": "#f2f1ec", "theme": "dark", "cssVar": "--white", "tonalRamp": ["#1d1c19", "#3a3935", "#5c5a54", "#807e76", "#a6a49b", "#cbc9c1", "#e3e2dc", "#f2f1ec"] },
+      "board-text": { "role": "neutral", "displayName": "Board Text", "canonical": "#d8d6cf", "theme": "dark", "cssVar": "--text", "tonalRamp": ["#1d1c19", "#3a3935", "#5c5a54", "#807e76", "#a6a49b", "#d8d6cf", "#e8e7e2", "#f6f5f2"] },
+      "board-dim": { "role": "neutral", "displayName": "Board Dim", "canonical": "#9a978d", "theme": "dark", "cssVar": "--dim", "tonalRamp": ["#1d1c19", "#3a3935", "#5c5a54", "#7b786f", "#9a978d", "#b8b6ae", "#d6d4ce", "#f2f1ec"] },
+      "board-rule": { "role": "neutral", "displayName": "Board Rule", "canonical": "#2b2b2b", "theme": "dark", "cssVar": "--rule", "tonalRamp": ["#0b0b0b", "#151515", "#202020", "#2b2b2b", "#3a3a3a", "#5e5e5e", "#9a9a9a", "#e6e6e6"] },
+      "board-rule-strong": { "role": "neutral", "displayName": "Board Rule Strong", "canonical": "#3a3a3a", "theme": "dark", "cssVar": "--rule-strong", "tonalRamp": ["#0b0b0b", "#1a1a1a", "#2b2b2b", "#3a3a3a", "#525252", "#767676", "#a8a8a8", "#e6e6e6"] },
+      "poster-yellow": { "role": "neutral", "displayName": "Poster Yellow", "canonical": "#f6cf2c", "theme": "light", "cssVar": "--page / --housing / --amber-ink", "tonalRamp": ["#3d3006", "#5f4b09", "#85690d", "#b8971a", "#dcb522", "#f6cf2c", "#f9e07a", "#fdf3c9"] },
+      "poster-ink": { "role": "primary", "displayName": "Poster Ink", "canonical": "#111111", "theme": "light", "cssVar": "--amber / --white / --rule-strong", "tonalRamp": ["#111111", "#1c1c1c", "#2b2b2b", "#444444", "#666666", "#8f8f8f", "#bdbdbd", "#ebebeb"] },
+      "poster-text": { "role": "neutral", "displayName": "Poster Text", "canonical": "#1c1a12", "theme": "light", "cssVar": "--text", "tonalRamp": ["#1c1a12", "#2f2c1f", "#47432f", "#635e44", "#827c5d", "#a69f7e", "#cbc5a6", "#ede9d6"] },
+      "poster-dim": { "role": "neutral", "displayName": "Poster Dim", "canonical": "#4b410c", "theme": "light", "cssVar": "--dim", "tonalRamp": ["#1f1b05", "#332c08", "#4b410c", "#665813", "#85741f", "#a8943a", "#cdbb6c", "#efe4b4"] },
+      "poster-rule": { "role": "neutral", "displayName": "Poster Rule", "canonical": "#b8971a", "theme": "light", "cssVar": "--rule", "tonalRamp": ["#3a2f07", "#5a490b", "#7c6510", "#9a7e15", "#b8971a", "#d2b543", "#e6d283", "#f7eec5"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name in the board head only; uppercase Barlow Condensed 700." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles, uppercase. The closing call scales to clamp(40px, 6vw, 84px), 14ch." },
+      "title": { "displayName": "Title", "purpose": "Employer names on departure notices, uppercase." },
+      "flap": { "displayName": "Flap", "purpose": "Characters inside split-flap modules: times, destinations, statuses. 15.5px under 420px." },
+      "lede": { "displayName": "Lede", "purpose": "The summary paragraph, max 62ch; key figures 600 in the signal colour." },
+      "body": { "displayName": "Body", "purpose": "Running text and notice bullets, max 75ch; 16px under 760px. Tabular numerals page-wide." },
+      "line": { "displayName": "Line", "purpose": "The condensed line under a via, and stack lists at 16px." },
+      "label": { "displayName": "Label", "purpose": "Column heads, info-cell headings, the clock caption; 14-15px uppercase, 0.12em." },
+      "control": { "displayName": "Control", "purpose": "Buttons at 17px; tabs and the theme switch at 15px; uppercase, 0.08em." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "flap-tick", "value": "70ms steps(1)", "purpose": "Character colour flashes from 55% amber toward the module on each flip." },
+      { "name": "flap-fall", "value": "70ms cubic-bezier(.5, 0, 1, 1)", "purpose": "Upper half of a tile falls over the seam: perspective(60px) rotateX(0 to -90deg)." },
+      { "name": "flap-scramble-interval", "value": "55ms", "purpose": "Time between flips while a tile scrambles; 4-9 flips per tile from A-Z0-9." },
+      { "name": "flap-scramble-stagger", "value": "140ms + 110ms per row + 14ms per tile", "purpose": "Board settles top row first, once on load. Skipped under reduced motion and in light theme." },
+      { "name": "state-colour", "value": "150ms", "purpose": "Colour, background and border transitions on buttons, tabs and clickable rows. Removed under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "nav-collapse", "value": "900px", "purpose": "Nav keeps Contact only; notices and info grid stack; skill headings 190px." },
+      { "name": "board-stack", "value": "760px", "purpose": "Departure rows become per-row grids; skills table stacks; body 16px." },
+      { "name": "narrow", "value": "420px", "purpose": "Flap size fixed at 15.5px; buttons stretch to fill the row." }
+    ],
+    "themes": [
+      { "name": "dark", "selector": ":root", "purpose": "Default. The split-flap board." },
+      { "name": "light", "selector": ":root[data-theme=\"light\"]", "purpose": "The printed timetable poster; modules and seam transparent, 3px ink board frame, no scramble." },
+      { "name": "print", "selector": "@media print", "purpose": "White paper, black ink; top bar and actions hidden." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The boarding action (Download CV, email). One per action group.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M12 3v12m0 0l-5-5m5 5l5-5M4 20h16\"/></svg>Download CV (PDF)</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; font: 600 17px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: 14px 18px; border: 1px solid var(--amber, #f2c230); border-radius: 0; background: var(--amber, #f2c230); color: var(--amber-ink, #0b0b0b); transition: background-color .15s, color .15s, border-color .15s; } .ds-btn-primary svg { width: 18px; height: 18px; flex: none; } .ds-btn-primary:hover { background: var(--white, #f2f1ec); border-color: var(--white, #f2f1ec); color: var(--page, #0b0b0b); } .ds-btn-primary:focus-visible { outline: 2px solid var(--amber, #f2c230); outline-offset: 3px; }"
+    },
+    {
+      "name": "Board Button",
+      "kind": "button",
+      "refersTo": "button-board",
+      "description": "Secondary board control: outline, white label, turns amber on hover.",
+      "html": "<a class=\"ds-btn-board\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 5h18v14H3z\"/><path d=\"M3 6l9 7 9-7\"/></svg>Email me</a>",
+      "css": ".ds-btn-board { display: inline-flex; align-items: center; gap: 10px; font: 600 17px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: 14px 18px; border: 1px solid var(--rule-strong, #3a3a3a); border-radius: 0; background: transparent; color: var(--white, #f2f1ec); transition: background-color .15s, color .15s, border-color .15s; } .ds-btn-board svg { width: 18px; height: 18px; flex: none; } .ds-btn-board:hover { border-color: var(--amber, #f2c230); color: var(--amber, #f2c230); } .ds-btn-board:focus-visible { outline: 2px solid var(--amber, #f2c230); outline-offset: 3px; }"
+    },
+    {
+      "name": "Flap Modules",
+      "kind": "custom",
+      "refersTo": "flap-module",
+      "description": "Signature: one character per split-flap tile. Default amber-on-black, and the single lit (inverted) variant for the live row.",
+      "html": "<div class=\"ds-flap-demo\"><span class=\"ds-flap\"><span class=\"m\">2</span><span class=\"m\">0</span><span class=\"m\">2</span><span class=\"m\">5</span><span class=\"m sp\"></span><span class=\"m\">D</span><span class=\"m\">E</span><span class=\"m\">P</span></span><span class=\"ds-flap live\"><span class=\"m\">B</span><span class=\"m\">O</span><span class=\"m\">A</span><span class=\"m\">R</span><span class=\"m\">D</span></span></div>",
+      "css": ".ds-flap-demo { display: flex; flex-direction: column; gap: 14px; padding: 24px; background: var(--housing, #121212); } .ds-flap { display: inline-flex; gap: .09em; font: 600 27px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; text-transform: uppercase; color: var(--amber, #f2c230); font-variant-numeric: tabular-nums; --top: var(--module-top, #2e2e2e); --bot: var(--module, #262626); --sm: var(--seam, #000); } .ds-flap .m { display: inline-grid; place-items: center; width: .66em; height: 1.36em; border-radius: .07em; background: linear-gradient(var(--top) 0 calc(50% - .5px), var(--sm) 0 calc(50% + .5px), var(--bot) 0); } .ds-flap .m.sp { background: transparent; width: .4em; } .ds-flap.live { color: var(--amber-ink, #0b0b0b); --top: color-mix(in srgb, var(--amber, #f2c230) 90%, white); --bot: var(--amber, #f2c230); --sm: color-mix(in srgb, var(--amber, #f2c230) 70%, black); }"
+    },
+    {
+      "name": "Departure Row",
+      "kind": "card",
+      "refersTo": "flap-module",
+      "description": "One board row: time, destination, via with its line, status. Whole row clickable; hover lifts 4% toward white and underlines the via.",
+      "html": "<table class=\"ds-dep\"><tbody><tr><td><span class=\"ds-fl\"><span>2</span><span>0</span><span>2</span><span>5</span></span></td><td><span class=\"ds-fl\"><span>R</span><span>4</span><span>M</span></span></td><td><span class=\"via\">Backend Laravel Developer</span><span class=\"line\">PHP 8 · Laravel 7–12 · GCP · Remote</span></td><td class=\"st\"><span class=\"ds-fl\"><span>D</span><span>E</span><span>P</span></span></td></tr></tbody></table>",
+      "css": ".ds-dep { width: 100%; border-collapse: collapse; background: var(--housing, #121212); } .ds-dep td { padding: 12px 12px 12px 0; border-top: 1px solid var(--rule, #2b2b2b); vertical-align: middle; } .ds-dep td:first-child { padding-left: 16px; } .ds-dep .st { text-align: right; padding-right: 16px; } .ds-dep tr { cursor: pointer; transition: background-color .15s; } .ds-dep tr:hover { background: color-mix(in srgb, var(--white, #f2f1ec) 4%, transparent); } .ds-dep tr:hover .via { text-decoration: underline; text-underline-offset: 4px; } .ds-fl { display: inline-flex; gap: .09em; font: 600 22px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; color: var(--amber, #f2c230); } .ds-fl span { display: inline-grid; place-items: center; width: .66em; height: 1.36em; border-radius: .07em; background: linear-gradient(var(--module-top, #2e2e2e) 0 calc(50% - .5px), var(--seam, #000) 0 calc(50% + .5px), var(--module, #262626) 0); } .ds-dep .via { display: block; font: 500 17px/1.3 Barlow, system-ui, sans-serif; color: var(--white, #f2f1ec); } .ds-dep .line { display: block; margin-top: 2px; font: 500 15px/1.35 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .05em; color: var(--dim, #9a978d); }"
+    },
+    {
+      "name": "Board Tabs",
+      "kind": "nav",
+      "refersTo": "board-tab",
+      "description": "Thin row of tabs in the sticky top bar, the flap monogram, and the bordered theme switch.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-mark\" href=\"#\"><span>O</span><span>V</span></a><nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"true\">Departures</a><a href=\"#\">Skills</a><a href=\"#\">Info</a><a href=\"#\">Contact</a></nav><button class=\"ds-switch\" type=\"button\">Light</button></header>",
+      "css": ".ds-bar { display: flex; align-items: center; gap: 20px; height: 56px; padding: 0 20px; background: var(--page, #0b0b0b); border-bottom: 1px solid var(--rule, #2b2b2b); } .ds-mark { display: flex; gap: 3px; font: 700 20px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; text-decoration: none; } .ds-mark span { display: grid; place-items: center; width: 22px; height: 28px; color: var(--amber, #f2c230); background: linear-gradient(var(--module-top, #2e2e2e) 0 13.5px, var(--seam, #000) 0 14.5px, var(--module, #262626) 0); } .ds-tabs { display: flex; gap: 2px; margin-left: auto; } .ds-tabs a, .ds-switch { font: 600 15px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--dim, #9a978d); padding: 9px 12px; border: 0; background: none; cursor: pointer; transition: color .15s, background-color .15s; } .ds-tabs a:hover, .ds-switch:hover { color: var(--white, #f2f1ec); background: var(--housing, #121212); } .ds-tabs a[aria-current=\"true\"] { color: var(--amber, #f2c230); } .ds-switch { border: 1px solid var(--rule-strong, #3a3a3a); color: var(--white, #f2f1ec); } .ds-tabs a:focus-visible, .ds-switch:focus-visible { outline: 2px solid var(--amber, #f2c230); outline-offset: 3px; }"
+    },
+    {
+      "name": "Departure Notice",
+      "kind": "card",
+      "refersTo": "title",
+      "description": "Ruled two-column notice for one role: employer, dates and place left; title, about, signal-bar bullets and a Stack line right.",
+      "html": "<article class=\"ds-notice\"><div><h3>WebRocks</h3><p class=\"when\">03/2021 – 11/2024</p><p class=\"where\">Chisinau, Moldova</p></div><div><p class=\"title\">PHP Team Lead &amp; Backend Engineer</p><p class=\"about\">Outsourcing company, HQ in the Netherlands</p><ul><li>Led a <strong>backend team of 5</strong>, running weekly planning and retrospectives.</li><li>Built <strong>subscription billing</strong>: plans, seat limits and invoices.</li></ul><p class=\"stack\"><b>Stack</b>PHP, Laravel, Vue.js, MySQL, Redis, AWS</p></div></article>",
+      "css": ".ds-notice { display: grid; grid-template-columns: minmax(180px, 240px) 1fr; gap: 12px 40px; padding: 32px 0; border-top: 1px solid var(--rule-strong, #3a3a3a); border-bottom: 1px solid var(--rule-strong, #3a3a3a); background: var(--page, #0b0b0b); color: var(--text, #d8d6cf); font: 400 17px/1.6 Barlow, system-ui, sans-serif; } .ds-notice h3 { margin: 0; font: 700 32px/1 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; text-transform: uppercase; color: var(--white, #f2f1ec); } .ds-notice .when { margin: 10px 0 0; font: 600 18px/1.2 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .06em; color: var(--amber, #f2c230); } .ds-notice .where { margin: 8px 0 0; font-size: 15px; color: var(--dim, #9a978d); } .ds-notice .title { margin: 0 0 6px; font: 600 21px/1.3 Barlow, system-ui, sans-serif; color: var(--white, #f2f1ec); } .ds-notice .about { margin: 0 0 14px; color: var(--dim, #9a978d); } .ds-notice ul { margin: 0 0 16px; padding: 0; list-style: none; } .ds-notice li { position: relative; padding-left: 22px; margin-bottom: 8px; } .ds-notice li::before { content: \"\"; position: absolute; left: 0; top: .62em; width: 10px; height: 4px; background: var(--amber, #f2c230); } .ds-notice li strong { color: var(--white, #f2f1ec); font-weight: 600; } .ds-notice .stack { margin: 0; font: 500 16px/1.5 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .03em; color: var(--dim, #9a978d); } .ds-notice .stack b { margin-right: 6px; color: var(--amber, #f2c230); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Lines Served",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Skills as a ruled two-column table with amber condensed headings; never chips.",
+      "html": "<table class=\"ds-lines\"><tbody><tr><th scope=\"row\">Languages</th><td>PHP 8.x, Go, Python 3, JavaScript, TypeScript, Bash</td></tr><tr><th scope=\"row\">Cloud</th><td>AWS (SQS, EC2, S3, Lambda, API Gateway), GCP</td></tr></tbody></table>",
+      "css": ".ds-lines { width: 100%; border-collapse: collapse; background: var(--page, #0b0b0b); font: 400 17px/1.6 Barlow, system-ui, sans-serif; } .ds-lines th, .ds-lines td { text-align: left; vertical-align: baseline; padding: 14px 24px 14px 0; border-top: 1px solid var(--rule, #2b2b2b); } .ds-lines tr:last-child th, .ds-lines tr:last-child td { border-bottom: 1px solid var(--rule, #2b2b2b); } .ds-lines th { width: 220px; font: 600 18px/1.25 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--amber, #f2c230); } .ds-lines td { color: var(--text, #d8d6cf); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Departure Board",
+    "overview": "The CV is read the way a traveller reads a station board: in seconds, row by row, with the live departure lit. At night (the default, dark theme) it is a split-flap board: a black housing, near-black flap modules cut by a hairline seam, amber characters set one per tile, white board headings. By day (light theme) the same information is the station's printed timetable poster: signal-yellow paper, black ink, a heavy black frame and ruled rows, no flaps. Both themes are one world, two materials; the structure, type and order never change between them.\n\nDensity is a board's density: tight rows, fixed columns, uppercase condensed data, generous section breaks between the board and the departure notices below it. Everything is flat and square. Depth exists in exactly one place, the flap module, where the upper half of a tile and its seam imply the mechanism. Motion exists in exactly one form: stepped flips. On load the board scrambles and settles once, top row first; reduced motion and the light poster show the settled board.\n\nThe world refuses the developer-portfolio template: no hero section with a portrait, no facts card, no chip grid of technologies. Skills are a ruled two-column table (\"lines served\"), not tags.",
+    "keyCharacteristics": [
+      "Split-flap character modules for board data only: times, destinations, statuses.",
+      "One inverted amber row (the live departure); all other rows amber-on-black.",
+      "Barlow Condensed uppercase for everything the board would print; Barlow for sentences.",
+      "Tabular numerals on the whole page.",
+      "Zero radius, zero shadows, 1px rules; the light poster swaps to a 3px ink frame.",
+      "Stepped flap motion only; state changes are short colour transitions."
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Each theme has one signal colour (amber at night, ink by day) and it marks data, state and the primary action only. Never introduce a second accent hue.", "section": "colors" },
+      { "name": "The One Lit Row Rule", "body": "Only the live row (NOW / YOUR TEAM / BOARDING) is inverted: amber tiles with ink characters, a darker amber seam. Every other row stays amber on black. One lit row per board.", "section": "colors" },
+      { "name": "The Same Board Rule", "body": "Themes swap materials through the same custom-property names; no component may branch its layout or content by theme. Print uses the same mechanism (white paper, black ink, no bar or actions).", "section": "colors" },
+      { "name": "The Board Prints Condensed Rule", "body": "Anything the board itself would display (names, headings, column heads, data, dates, buttons, tabs) is Barlow Condensed, mostly uppercase. Anything a person would read as a sentence is Barlow, sentence case.", "section": "typography" },
+      { "name": "The Tabular Everywhere Rule", "body": "`font-variant-numeric: tabular-nums` is set on the body; years, times and dates must align column to column.", "section": "typography" },
+      { "name": "The Flat Housing Rule", "body": "No box-shadow, no blur, no glass. If something needs to separate, it gets a rule or a housing tone, never a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** set times, destinations and statuses as flap modules, and only those; headings and sentences stay as type.",
+      "**Do** keep exactly one lit (inverted) row on any board.",
+      "**Do** route every themed colour through the shared custom properties so dark, light and print stay one board.",
+      "**Do** use Signal Amber (Poster Ink by day) for data, state and the primary action only.",
+      "**Do** size board columns in multiples of the flap size so tiles never clip.",
+      "**Do** keep authored motion stepped (flap ticks) and let reduced motion show the settled board.",
+      "**Do** separate with 1px rules and housing tone."
+    ],
+    "donts": [
+      "**Don't** add box-shadows, blurs, gradients beyond the flap tile, or rounded corners outside the flap tile.",
+      "**Don't** introduce a second accent hue or tint rows with colour other than the lit row.",
+      "**Don't** render skills or stack as chips or tag pills; they are ruled lines of text.",
+      "**Don't** build a hero-plus-facts-card portfolio layout; the board is the first viewport.",
+      "**Don't** use smooth eased fades or slides as authored motion; UI state changes are 150ms colour transitions only.",
+      "**Don't** put small uppercase labels above headings; column heads and cell headings label data, not titles.",
+      "**Don't** show flap tiles in the light poster; the poster is printed, not mechanical."
+    ]
+  }
+}
