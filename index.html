@@ -669,17 +669,27 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   });
 
   // the one authored motion: the board scrambles and settles, top row first, once
-  if (light || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // skipped for light, reduced motion, and tabs opened in the background (their timers are throttled)
+  if (light || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var POOL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-  var rows = document.querySelectorAll('.dep tbody tr');
-  rows.forEach(function (tr, r) {
+  var mods = [], done = false;
+  function settle() {
+    if (done) return;
+    done = true;
+    mods.forEach(function (m) { m.textContent = m.dataset.c; m.classList.remove('tick'); });
+  }
+  document.addEventListener('visibilitychange', function () { if (document.hidden) settle(); });
+  setTimeout(settle, 2600);
+  document.querySelectorAll('.dep tbody tr').forEach(function (tr, r) {
     tr.querySelectorAll('.m:not(.sp)').forEach(function (m, i) {
-      var target = m.dataset.c, steps = 4 + ((i * 7 + r * 3) % 6), n = 0;
+      var steps = 4 + ((i * 7 + r * 3) % 6), n = 0;
+      mods.push(m);
       m.textContent = POOL[(i * 11 + r * 5) % POOL.length];
       setTimeout(function run() {
+        if (done) return;
         n++;
         m.classList.remove('tick'); void m.offsetWidth; m.classList.add('tick');
-        m.textContent = n >= steps ? target : POOL[Math.floor(Math.random() * POOL.length)];
+        m.textContent = n >= steps ? m.dataset.c : POOL[Math.floor(Math.random() * POOL.length)];
         if (n < steps) setTimeout(run, 55);
         else setTimeout(function () { m.classList.remove('tick'); }, 90);
       }, 140 + r * 110 + i * 14);
