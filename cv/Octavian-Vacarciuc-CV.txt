@@ -62,7 +62,7 @@ Stack: PHP, Laravel, JavaScript, MySQL
 
 TECHNICAL SKILLS
 Programming Languages: PHP 8.x, Go, Python 3, JavaScript, TypeScript, Bash
-Frameworks & Runtimes: Laravel 7-12, Eloquent ORM, Laravel Queues, Laravel Passport, Laravel Sanctum, Laravel Horizon, Laravel Telescope, Vue.js, AngularJS, Node.js
+Frameworks & Runtimes: Laravel 7-12, Eloquent ORM, Laravel Queues, Laravel Passport, Laravel Sanctum, Laravel Horizon, Laravel Telescope, Symfony, Vue.js, AngularJS, Node.js
 PHP Tooling & Testing: Composer, PSR, PHP-CS-Fixer, PHPStan, PHPUnit, Selenium
 Databases & Search: PostgreSQL (EXPLAIN, indexing), MySQL, Redis, Elasticsearch, Memcached, Google Spanner, Google Cloud Datastore
 Cloud: AWS (SQS, EC2, S3, Lambda, API Gateway), Google Cloud Platform (GCP)
@@ -70,9 +70,12 @@ Infrastructure & CI/CD: Docker, Kubernetes, Nginx, Linux, CI/CD, GitHub Actions,
 Messaging & Real-Time: Kafka, RabbitMQ, WebSockets, WebRTC
 APIs & Integrations: REST, Webhooks, OAuth2, JWT, OpenAPI/Swagger, Stripe, Pusher, Mailgun
 Monitoring: Prometheus, Grafana, Sentry, ELK Stack
-Architecture & Practices: Microservices, SOLID, DDD, Event-Driven Architecture, CQRS, TDD, Subscription Billing, Laravel Upgrades, Agile/Scrum, Code Review
-AI Tools: Claude Code, Codex, OpenCode, Ollama, Local LLMs
+Architecture & Practices: Microservices, SOLID, DDD, Event-Driven Architecture, CQRS, TDD, Subscription Billing, Laravel Upgrades, Agile/Scrum
+AI & Computer Vision: Claude Code, Codex, OpenCode, Ollama, Local LLMs, YOLO, OCR
 Other Tools: Git, Jira, tShark, Wireshark
+
+SOFT SKILLS
+Team Leadership, Mentoring, Async Remote Communication, Working Directly with Clients and Product Owners, Planning and Prioritization, Cross-Team Coordination, Code Review, Ownership, Working Under Pressure, Problem Solving
 
 EDUCATION
 Bachelor of Information Technology | UPSC, Chisinau | 2014 - 2017
